@@ -4,7 +4,7 @@ nixPkgs = ["php84", "php84Extensions.pdo_mysql", "php84Extensions.mbstring", "ph
 [phases.build]
 cmds = [
     "composer install --no-dev --optimize-autoloader --no-interaction",
-    "npm ci",
+    "npm install --no-audit --no-fund",
     "npm run build",
 ]
 
